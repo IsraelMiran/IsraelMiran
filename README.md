@@ -11,10 +11,10 @@ Desarrollador enfocado en el desarrollo backend con PHP y Symfony. He participad
 | Área | Tecnologías |
 |:---|:---|
 | **Backend** | `PHP` · `Symfony` · `Doctrine ORM` |
-| **Frontend** | `HTML` · `CSS` · `JavaScript` · `Twig` · `Bootstrap` |
+| **Frontend** | `HTML` · `CSS` · `JavaScript` · `Twig` · `Bootstrap` · `Ionic` · `Angular` |
 | **Bases de datos** | `MySQL` · `SQL` |
-| **Integraciones** | `APIs REST` · `Autenticación` · `Webhooks` |
-| **Herramientas** | `Git` · `GitHub` |
+| **Integraciones** | `APIs REST` · `Autenticación` |
+| **Herramientas** | `Git` · `GitHub` · `VS` |
 
 ---
 
