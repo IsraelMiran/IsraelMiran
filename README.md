@@ -1,16 +1,86 @@
-## Hi there 👋
+# Israel Miranda
 
-<!--
-**IsraelMiran/IsraelMiran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador Web | Ingeniería en Sistemas**
 
-Here are some ideas to get you started:
+Desarrollador enfocado en el desarrollo backend con PHP y Symfony. He participado en la construcción de sistemas web orientados a la gestión de información, inventarios, usuarios y procesos administrativos. Me interesa trabajar en la lógica y estructura de las aplicaciones, desde el diseño de bases de datos y la relación entre entidades hasta la implementación de funcionalidades, servicios e integraciones con APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tecnologías
+
+| Área | Tecnologías |
+|:---|:---|
+| **Backend** | `PHP` · `Symfony` · `Doctrine ORM` |
+| **Frontend** | `HTML` · `CSS` · `JavaScript` · `Twig` · `Bootstrap` |
+| **Bases de datos** | `MySQL` · `SQL` |
+| **Integraciones** | `APIs REST` · `Autenticación` · `Webhooks` |
+| **Herramientas** | `Git` · `GitHub` |
+| **Explorando** | `WordPress` · `Odoo` |
+
+---
+
+## Proyectos personales
+
+### Sistema de gestión
+
+[Ver repositorio](ENLACE_AL_REPOSITORIO)
+
+Aplicación web desarrollada con Symfony para centralizar la administración de información y diferentes procesos del sistema.
+
+**Funcionalidades principales:**
+
+- Gestión de usuarios, roles y permisos.
+- Panel administrativo y módulos de gestión.
+- API REST con autenticación.
+- Integración con servicios externos mediante webhooks.
+
+**Stack tecnológico:**
+
+`PHP` · `Symfony` · `Doctrine ORM` · `MySQL` · `Twig`
+
+### Integración con WordPress
+
+[Ver repositorio](ENLACE_AL_REPOSITORIO)
+
+Desarrollo de una integración entre WordPress y una API REST para intercambiar información entre aplicaciones.
+
+**Funcionalidades principales:**
+
+- Desarrollo de funcionalidades en WordPress.
+- Comunicación con servicios externos mediante API.
+- Implementación de funcionalidades utilizando PHP y JavaScript.
+
+**Stack tecnológico:**
+
+`WordPress` · `PHP` · `JavaScript`
+
+---
+
+## Experiencia en proyectos
+
+### Sistema de inventarios — Bioproductos
+
+**2025**
+
+Participación en el desarrollo de un sistema web enfocado en la gestión y control de inventarios.
+
+### Sistema de tickets — Plataforma educativa Kaans
+
+**2024**
+
+Participación en el desarrollo de una plataforma para la administración y seguimiento de solicitudes mediante un sistema de tickets.
+
+> El código fuente de estos proyectos no es público debido a que fueron desarrollados para empresas.
+
+---
+
+## Contacto
+
+| Medio | Enlace |
+|:---|:---|
+| **LinkedIn** | [Mi perfil profesional](ENLACE_LINKEDIN) |
+| **Correo** | [Contactarme](mailto:TU_CORREO) |
+
+---
+
+<sub>Desarrollado con interés en seguir aprendiendo, construyendo y mejorando soluciones web.</sub>
