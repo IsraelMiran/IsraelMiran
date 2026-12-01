@@ -15,7 +15,6 @@ Desarrollador enfocado en el desarrollo backend con PHP y Symfony. He participad
 | **Bases de datos** | `MySQL` · `SQL` |
 | **Integraciones** | `APIs REST` · `Autenticación` · `Webhooks` |
 | **Herramientas** | `Git` · `GitHub` |
-| **Explorando** | `WordPress` · `Odoo` |
 
 ---
 
