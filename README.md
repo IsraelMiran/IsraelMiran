@@ -37,22 +37,6 @@ Aplicación web desarrollada con Symfony para centralizar la administración de 
 
 `PHP` · `Symfony` · `Doctrine ORM` · `MySQL` · `Twig`
 
-### Integración con WordPress
-
-[Ver repositorio](ENLACE_AL_REPOSITORIO)
-
-Desarrollo de una integración entre WordPress y una API REST para intercambiar información entre aplicaciones.
-
-**Funcionalidades principales:**
-
-- Desarrollo de funcionalidades en WordPress.
-- Comunicación con servicios externos mediante API.
-- Implementación de funcionalidades utilizando PHP y JavaScript.
-
-**Stack tecnológico:**
-
-`WordPress` · `PHP` · `JavaScript`
-
 ---
 
 ## Experiencia en proyectos
