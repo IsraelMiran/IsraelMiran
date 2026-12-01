@@ -78,8 +78,8 @@ Participación en el desarrollo de una plataforma para la administración y segu
 
 | Medio | Enlace |
 |:---|:---|
-| **LinkedIn** | [Mi perfil profesional](ENLACE_LINKEDIN) |
-| **Correo** | [Contactarme](mailto:TU_CORREO) |
+| **LinkedIn** | [Mi perfil profesional](https://www.linkedin.com/in/israel-miranda-5923a619b/) |
+| **Correo** | [Contactarme](mailto:miranda.antonio19@gmail.com) |
 
 ---
 
